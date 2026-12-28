@@ -1,0 +1,11 @@
+{
+  "name": "Jellyflix Accueil",
+  "key": "accueil",
+  "assembly": "Jellyflix.Accueil",
+  "guid": "e2b971af-0db8-4ed1-8387-017d8e1ca0af",
+  "owner": "Erusel",
+  "category": "General",
+  "overview": "Bandeau d'accueil, Top 10 et pages Films / Séries façon Netflix",
+  "description": "Bandeau d'accueil avec bandes-annonces, rangée « Top 10 du moment », pages Films / Séries façon Netflix (rangées par genre, vue grille) et accueil Jellyflix en mode Modern. Nécessite Jellyflix Core.",
+  "order": 30
+}
